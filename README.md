@@ -47,7 +47,7 @@
 
 ### Certifications
 
-- Certified Kubernetes Administrator (CKA) `(2026.12)`
+- [Certified Kubernetes Administrator (CKA)](https://www.credly.com/badges/018c7e95-822e-4098-91cb-aa275cff2640/public_url) `(2026.12)`
 - [Confluent Apache Kafka Fundamentals Accreditation](https://certificates.confluent.io/5469f32a-2817-4885-ae5c-5a4bf3f60b90) `(2026.04)`
 - [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/bbe2fad2-8edc-4fb5-8cd9-20b87d02aeb9/linked_in_profile) `(2026.03)`
 - [MongoDB Associate Developer](https://learn.mongodb.com/c/p27Rqg76SrCOVIbwaxkmDw) `(2025.10)`
